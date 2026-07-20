@@ -1,8 +1,8 @@
 # Exploratory Analysis -- MySQL
 
-**SQLite Database:** [Click Here](https://github.com/fintism24/Exploratory-Analysis---SQL/blob/main/Chinook_Sqlite.sqlite)
-**MySQL Database:** [Click Here](https://github.com/fintism24/Exploratory-Analysis---SQL/blob/main/chinnook.db)
-**Convert Python Script:** [Click Here](https://github.com/fintism24/Exploratory-Analysis---SQL/blob/main/Convert.py)
+- **SQLite Database:** [Click Here](https://github.com/fintism24/Exploratory-Analysis---SQL/blob/main/Chinook_Sqlite.sqlite)
+- **MySQL Database:** [Click Here](https://github.com/fintism24/Exploratory-Analysis---SQL/blob/main/chinnook.db)
+- **Convert Python Script:** [Click Here](https://github.com/fintism24/Exploratory-Analysis---SQL/blob/main/Convert.py)
 
 **Goal:** To convert the Chinnook database from SQLite to MySQL database and then explore the database in MySQL
 
